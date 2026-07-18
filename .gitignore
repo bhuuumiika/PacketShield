@@ -1,0 +1,20 @@
+# PacketShield GitIgnore
+
+# Scapy Cache Directory (created by launcher)
+.cache/
+
+# Network Traffic Capture Logs (contain sensitive local network data)
+*.pcap
+
+# Local Alerts Log File
+packetshield_alerts.log
+
+# Python compiled cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
+Thumbs.db
